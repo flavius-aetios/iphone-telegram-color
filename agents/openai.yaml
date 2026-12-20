@@ -1,0 +1,4 @@
+interface:
+  display_name: "Цвета iPhone как в Telegram"
+  short_description: "Преобразование HDR в SDR по образцу Telegram"
+  default_prompt: "Используй $iphone-telegram-color, чтобы обработать видео с iPhone как в Telegram и сохранить оригинал."
